@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>ARROW ESCAPE — Think. Trace. Escape.</title>
+    <meta
+      name="description"
+      content="A minimalist mobile arrow maze puzzle game with 200 progressive levels, 18 unique puzzle silhouettes, zoom controls, and daily challenges."
+    />
+    <meta property="og:title" content="ARROW ESCAPE — Think. Trace. Escape." />
+    <meta
+      property="og:description"
+      content="Tap arrows to clear the path across 200 handcrafted and procedurally validated silhouette mazes."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/assets/aistudio/file_00000000be84821195e498c9992ecc5b_0c2a6922.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#1685FF" />
+    <link rel="icon" type="image/png" href="/assets/aistudio/file_00000000be84821195e498c9992ecc5b_0c2a6922.png" />
+    <link rel="apple-touch-icon" href="/assets/aistudio/file_00000000be84821195e498c9992ecc5b_0c2a6922.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      #privacy-policy {
+        display: block;
+        box-sizing: border-box;
+        min-height: 100vh;
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+        user-select: text;
+        -webkit-user-select: text;
+        background: linear-gradient(180deg, #e8f3ff 0%, #f7fbff 50%, #e1f0ff 100%);
+        color: #080f49;
+        padding: 24px 16px 48px;
+        font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+        line-height: 1.65;
+      }
+      #root:not(:empty) ~ #privacy-policy:not(:target) {
+        display: none;
+      }
+      #privacy-policy:target {
+        display: block;
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+      }
+      #privacy-policy .pp-card {
+        max-width: 780px;
+        margin: 0 auto;
+        background: #ffffff;
+        border-radius: 20px;
+        padding: 32px 24px;
+        box-shadow: 0 12px 32px -10px rgba(13, 47, 117, 0.16);
+        border: 1px solid rgba(22, 133, 255, 0.12);
+      }
+      #privacy-policy h1 {
+        font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+        font-size: 1.9rem;
+        font-weight: 800;
+        margin: 12px 0 4px;
+        color: #080f49;
+      }
+      #privacy-policy h2 {
+        font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+        font-size: 1.2rem;
+        font-weight: 700;
+        margin: 24px 0 8px;
+        color: #0b4db8;
+      }
+      #privacy-policy p,
+      #privacy-policy li {
+        font-size: 0.96rem;
+        color: #1f2b5a;
+        margin: 0 0 10px;
+      }
+      #privacy-policy ul {
+        padding-left: 20px;
+        margin: 0 0 12px;
+      }
+      #privacy-policy a {
+        color: #1685ff;
+        text-decoration: underline;
+      }
+      #privacy-policy .pp-back {
+        display: inline-block;
+        font-size: 0.9rem;
+        font-weight: 700;
+        text-decoration: none;
+        color: #1685ff;
+        background: #ebf4ff;
+        padding: 8px 14px;
+        border-radius: 999px;
+      }
+      #privacy-policy .pp-meta {
+        font-size: 0.85rem;
+        color: #53628e;
+        margin-bottom: 18px;
+      }
+    </style>
+  </head>
+  <body class="antialiased selection:bg-[#1685FF]/20 selection:text-[#080F49]">
+    <div id="root"></div>
+
+    <section id="privacy-policy" aria-label="Privacy Policy">
+      <div class="pp-card">
+        <a href="#" class="pp-back">&larr; Back to Game</a>
+        <h1>Privacy Policy</h1>
+        <p class="pp-meta">
+          App Name: <strong>ARROW ESCAPE</strong> &middot; Effective Date: December 29, 2026 &middot;
+          Developer: <strong>Roy Developer</strong>
+        </p>
+
+        <p>
+          This Privacy Policy describes how <strong>ARROW ESCAPE</strong> (&ldquo;we&rdquo;,
+          &ldquo;our&rdquo;, or &ldquo;us&rdquo;) handles information when you use our mobile
+          application and web version. By playing ARROW ESCAPE, you agree to the collection and use
+          of information in accordance with this policy.
+        </p>
+
+        <h2>1. Information We Collect</h2>
+        <ul>
+          <li>
+            <strong>Local Game Data:</strong> Game progress (completed levels, stars, coins,
+            speed-run records, streaks, and sound/music preferences) is stored locally on your
+            device. On Android, local preferences are encrypted using Android Keystore (AES-256-GCM).
+          </li>
+          <li>
+            <strong>Remote Configuration (Firebase):</strong> The app may connect to Google Firebase
+            (Cloud Firestore) to fetch non-personal game configuration such as level counts,
+            difficulty settings, and ad configuration.
+          </li>
+          <li>
+            <strong>Administrator Sign-In (Firebase Authentication):</strong> Optional Google Sign-In
+            is used strictly for authorized administrator access to manage remote configuration. If
+            used, Firebase processes basic account identifiers (email address, user ID, and
+            verification status).
+          </li>
+          <li>
+            <strong>Advertising &amp; Diagnostic Data (Unity Ads):</strong> We use Unity Ads to
+            display banner, interstitial, and rewarded advertisements. Unity Ads may automatically
+            collect device identifiers (such as the Google Advertising ID), IP address, device type,
+            operating system version, app interactions, and crash/diagnostic data to deliver,
+            measure, and prevent fraud in advertisements.
+          </li>
+        </ul>
+
+        <h2>2. How We Use Information</h2>
+        <ul>
+          <li>Save and restore your game progress and preferences on your device.</li>
+          <li>Deliver game configuration updates and balance adjustments remotely.</li>
+          <li>Provide rewarded ads (e.g., optional coins, hints, or revives) and display ads.</li>
+          <li>Maintain app security, stability, and prevent abuse or fraudulent activity.</li>
+        </ul>
+
+        <h2>3. Third-Party Services</h2>
+        <p>
+          ARROW ESCAPE uses the following third-party services that may collect information used to
+          identify you or your device according to their own privacy policies:
+        </p>
+        <ul>
+          <li>
+            <strong>Google Firebase</strong> (Authentication, Cloud Firestore, App Check) &mdash;
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+              Google Privacy Policy
+            </a>
+          </li>
+          <li>
+            <strong>Unity Ads</strong> &mdash;
+            <a
+              href="https://unity.com/legal/privacy-policy"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Unity Privacy Policy
+            </a>
+          </li>
+        </ul>
+
+        <h2>4. Data Security</h2>
+        <p>
+          We take reasonable measures to protect your information, including HTTPS encrypted network
+          communication and hardware-backed Android Keystore encryption for local game settings and
+          cached configuration. However, no method of electronic storage or transmission over the
+          internet is 100% secure.
+        </p>
+
+        <h2>5. Children&rsquo;s Privacy</h2>
+        <p>
+          ARROW ESCAPE does not knowingly collect personally identifiable information from children
+          under the age of 13. If you believe a child has provided personal information to us,
+          please contact us so we can promptly remove it.
+        </p>
+
+        <h2>6. Your Choices &amp; Data Deletion</h2>
+        <ul>
+          <li>
+            <strong>Reset Local Data:</strong> You can clear all local game progress and settings at
+            any time by clearing the app&rsquo;s storage in your device settings or uninstalling the
+            app.
+          </li>
+          <li>
+            <strong>Ad Controls:</strong> You can reset or delete your Google Advertising ID and opt
+            out of personalized ads in your Android device settings under
+            <em>Google &rarr; Ads</em> (or <em>Settings &rarr; Privacy &rarr; Ads</em>).
+          </li>
+          <li>
+            <strong>Account/Data Requests:</strong> To request deletion of any account or personal
+            data associated with optional sign-in, contact us using the email below.
+          </li>
+        </ul>
+
+        <h2>7. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time. Any changes will be posted on this
+          page with an updated effective date.
+        </p>
+
+        <h2>8. Contact Us</h2>
+        <p>
+          If you have any questions or requests regarding this Privacy Policy, please contact us at:
+          <br />
+          Email: <a href="mailto:roydeveloper7@gmail.com">roydeveloper7@gmail.com</a>
+        </p>
+      </div>
+    </section>
+
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
